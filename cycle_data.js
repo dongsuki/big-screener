@@ -1,6 +1,6 @@
 // 사이클 레이더 데이터 — build_cycle_data.py 가 자동 생성합니다. 직접 고치지 마세요.
-// 생성 시각: 2026-12-10 07:37
-window.CYCLE_UPDATED = "2026-12-10 07:30";
+// 생성 시각: 2026-12-11 07:37
+window.CYCLE_UPDATED = "2026-12-11 07:30";
 window.CYCLE_DATA = {
  "semiconductor": {
   "id": "semiconductor",
@@ -152,27 +152,27 @@ window.CYCLE_DATA = {
   "icon": "🚢",
   "indicator_name": "BDI 건화물선 운임지수",
   "unit": "pt",
-  "current_val": 3336.0,
-  "as_of": "2026-12-08",
+  "current_val": 3357.0,
+  "as_of": "2026-12-09",
   "source": "코리아쉬핑가제트 공개 데이터",
   "yoy": null,
   "percentile": null,
   "inverted": false,
   "thin_data": true,
-  "points": 80,
-  "span": "2026-08-18 ~ 2026-12-08",
+  "points": 81,
+  "span": "2026-08-18 ~ 2026-12-09",
   "status_badge": "자료 쌓이는 중",
   "status_color": "#94A3B8",
-  "current_comment": "최근값 3,336 pt (2026-12-08 기준). 아직 80개 값(2026-08-18~2026-12-08)만 모여 국면 판정은 보류합니다. 매일 갱신할수록 쌓입니다.",
+  "current_comment": "최근값 3,357 pt (2026-12-09 기준). 아직 81개 값(2026-08-18~2026-12-09)만 모여 국면 판정은 보류합니다. 매일 갱신할수록 쌓입니다.",
   "leader_principle": "해운업의 바닥은 수요가 아니라 '폐선(공급 감소)'이 만든다. 벌크선, 탱커선, 컨테이너선의 업황 주기를 엄격히 분리해 보아야 한다.",
   "historical_bottom": {
    "min": 2593.0,
    "max": 2740.0,
-   "label": "관측 구간(2026-08-18~2026-12-08) 하위 20% 구간"
+   "label": "관측 구간(2026-08-18~2026-12-09) 하위 20% 구간"
   },
   "bottom_band_val": 2740.0,
   "break_even": null,
-  "peak_val": 3575.0,
+  "peak_val": 3521.0,
   "valuation_guide": {
    "phase": "선종별 극심한 차별화 (벌크 5년 최고치 vs 탱커 슈퍼사이클 vs 컨테이너 조정)",
    "crowd_psychology": "BDI 3,600pt 급등 뉴스를 보고 컨테이너선사(HMM)를 잘못 사거나, 고점 부근에서 뒤늦게 추격 매수",
@@ -1875,10 +1875,10 @@ window.CYCLE_DATA = {
    "rows": [
     {
      "name": "미국 가스 재고",
-     "value": "3,834 Bcf · 이번 주 -24 · 5년 평균 대비 +2.3% · 작년 대비 -2.0%",
-     "as_of": "2026-11-27",
+     "value": "3,811 Bcf · 이번 주 -23 · 5년 평균 대비 +4.9% · 작년 대비 +2.0%",
+     "as_of": "2026-12-04",
      "auto": true,
-     "signal": "5년 평균 수준이에요",
+     "signal": "5년 평균보다 많아요 → 가격 약세 요인",
      "when": "매주 목요일 · EIA 주간 저장 보고서",
      "how": "시장 예상보다 많이 주입되면 약세, 적으면 강세 (시장 예상치는 무료 자료가 없어 5년 평균과 비교)",
      "link": "https://ir.eia.gov/ngs/ngs.html"
@@ -1922,10 +1922,10 @@ window.CYCLE_DATA = {
     },
     {
      "name": "3대 가격 차이",
-     "value": "HH 3.09 · TTF 24.46 · JKM 26.77 ($/MMBtu) · JKM−TTF +2.30 · TTF−HH +21.37",
+     "value": "HH 3.09 · TTF 23.97 · JKM 26.54 ($/MMBtu) · JKM−TTF +2.57 · TTF−HH +20.88",
      "as_of": "2026-12-09",
      "auto": true,
-     "signal": "JKM 이 TTF 보다 비싸요 → LNG 화물이 아시아로. 미국 대비 차이 +21.4달러 → 미국 LNG 수출 수익성 큼",
+     "signal": "JKM 이 TTF 보다 비싸요 → LNG 화물이 아시아로. 미국 대비 차이 +20.9달러 → 미국 LNG 수출 수익성 큼",
      "when": "매일 · JKM, TTF, HH (HH 는 EIA 현물가, TTF·JKM 은 선물 종가)",
      "how": "JKM−TTF 가 크면 화물이 아시아로, HH 와의 차이가 크면 미국 LNG 수익성 확대",
      "link": "https://www.eia.gov/dnav/ng/hist/rngwhhdd.htm"
