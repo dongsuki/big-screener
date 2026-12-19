@@ -1,6 +1,6 @@
 // 사이클 레이더 데이터 — build_cycle_data.py 가 자동 생성합니다. 직접 고치지 마세요.
-// 생성 시각: 2026-12-19 07:37
-window.CYCLE_UPDATED = "2026-12-19 07:30";
+// 생성 시각: 2026-12-20 07:37
+window.CYCLE_UPDATED = "2026-12-20 07:30";
 window.CYCLE_DATA = {
  "semiconductor": {
   "id": "semiconductor",
@@ -1926,10 +1926,10 @@ window.CYCLE_DATA = {
     },
     {
      "name": "3대 가격 차이",
-     "value": "HH 3.29 · TTF 22.03 · JKM 20.93 ($/MMBtu) · JKM−TTF -1.10 · TTF−HH +18.74",
+     "value": "HH 3.29 · TTF 22.42 · JKM 21.30 ($/MMBtu) · JKM−TTF -1.11 · TTF−HH +19.13",
      "as_of": "2026-12-18",
      "auto": true,
-     "signal": "TTF 가 JKM 보다 비싸요 → LNG 화물이 유럽으로. 미국 대비 차이 +18.7달러 → 미국 LNG 수출 수익성 큼",
+     "signal": "TTF 가 JKM 보다 비싸요 → LNG 화물이 유럽으로. 미국 대비 차이 +19.1달러 → 미국 LNG 수출 수익성 큼",
      "when": "매일 · JKM, TTF, HH (HH 는 EIA 현물가, TTF·JKM 은 선물 종가)",
      "how": "JKM−TTF 가 크면 화물이 아시아로, HH 와의 차이가 크면 미국 LNG 수익성 확대",
      "link": "https://www.eia.gov/dnav/ng/hist/rngwhhdd.htm"
