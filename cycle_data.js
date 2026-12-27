@@ -1,6 +1,6 @@
 // 사이클 레이더 데이터 — build_cycle_data.py 가 자동 생성합니다. 직접 고치지 마세요.
-// 생성 시각: 2026-12-27 07:36
-window.CYCLE_UPDATED = "2026-12-27 07:30";
+// 생성 시각: 2026-12-28 07:36
+window.CYCLE_UPDATED = "2026-12-28 07:30";
 window.CYCLE_DATA = {
  "semiconductor": {
   "id": "semiconductor",
@@ -293,27 +293,27 @@ window.CYCLE_DATA = {
   "icon": "📦",
   "indicator_name": "SCFI 상하이 컨테이너 운임지수",
   "unit": "pt",
-  "current_val": 3812.0,
-  "as_of": "2026-12-18",
+  "current_val": 3881.0,
+  "as_of": "2026-12-25",
   "source": "코리아쉬핑가제트 공개 데이터",
   "yoy": null,
   "percentile": null,
   "inverted": false,
   "thin_data": true,
-  "points": 18,
-  "span": "2026-08-21 ~ 2026-12-18",
+  "points": 19,
+  "span": "2026-08-21 ~ 2026-12-25",
   "status_badge": "자료 쌓이는 중",
   "status_color": "#94A3B8",
-  "current_comment": "최근값 3,812 pt (2026-12-18 기준). 아직 18개 값(2026-08-21~2026-12-18)만 모여 국면 판정은 보류합니다. 매일 갱신할수록 쌓입니다.",
+  "current_comment": "최근값 3,881 pt (2026-12-25 기준). 아직 19개 값(2026-08-21~2026-12-25)만 모여 국면 판정은 보류합니다. 매일 갱신할수록 쌓입니다.",
   "leader_principle": "업황 지표가 역사적 바닥 구간에서 돌아설 때가 길목이다. 지표가 최고치를 경신하고 실적 뉴스가 쏟아질 때는 이미 늦다.",
   "historical_bottom": {
    "min": 3409.0,
    "max": 3569.0,
-   "label": "관측 구간(2026-08-21~2026-12-18) 하위 20% 구간"
+   "label": "관측 구간(2026-08-21~2026-12-25) 하위 20% 구간"
   },
   "bottom_band_val": 3569.0,
   "break_even": null,
-  "peak_val": 3812.0,
+  "peak_val": 3881.0,
   "valuation_guide": {
    "phase": "과열 — 고점권",
    "crowd_psychology": "지표가 오르면 뉴스가 쏟아지고, 바닥에서는 아무도 쳐다보지 않는다.",
@@ -339,7 +339,8 @@ window.CYCLE_DATA = {
     "2026-11-27",
     "2026-12-04",
     "2026-12-11",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-25"
    ],
    "values": [
     3409.0,
@@ -359,7 +360,8 @@ window.CYCLE_DATA = {
     3569.0,
     3606.0,
     3715.0,
-    3812.0
+    3812.0,
+    3881.0
    ],
    "bottom_band_val": 3569.0
   },
@@ -1926,7 +1928,7 @@ window.CYCLE_DATA = {
     },
     {
      "name": "3대 가격 차이",
-     "value": "HH 2.70 · TTF 20.03 · JKM 20.74 ($/MMBtu) · JKM−TTF +0.71 · TTF−HH +17.33",
+     "value": "HH 2.70 · TTF 20.02 · JKM 20.74 ($/MMBtu) · JKM−TTF +0.72 · TTF−HH +17.32",
      "as_of": "2026-12-24",
      "auto": true,
      "signal": "JKM 이 TTF 보다 비싸요 → LNG 화물이 아시아로. 미국 대비 차이 +17.3달러 → 미국 LNG 수출 수익성 큼",
