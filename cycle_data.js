@@ -1,6 +1,6 @@
 // 사이클 레이더 데이터 — build_cycle_data.py 가 자동 생성합니다. 직접 고치지 마세요.
-// 생성 시각: 2026-12-30 08:13
-window.CYCLE_UPDATED = "2026-12-30 07:31";
+// 생성 시각: 2026-12-31 07:38
+window.CYCLE_UPDATED = "2026-12-31 07:31";
 window.CYCLE_DATA = {
  "semiconductor": {
   "id": "semiconductor",
@@ -1740,18 +1740,18 @@ window.CYCLE_DATA = {
   "icon": "🔥",
   "indicator_name": "미국 헨리허브 천연가스 현물가 (월평균)",
   "unit": "$/MMBtu",
-  "current_val": 3.01,
+  "current_val": 2.97,
   "as_of": "2026-12",
   "source": "미국 EIA 헨리허브 현물가 (일간 → 월평균)",
-  "yoy": -29.4,
-  "percentile": 52.0,
+  "yoy": -30.3,
+  "percentile": 47.0,
   "inverted": false,
   "thin_data": false,
   "points": 204,
   "span": "2010-01 ~ 2026-12",
   "status_badge": "중립 — 회복 중",
   "status_color": "#38BDF8",
-  "current_comment": "최근값 3.01 $/MMBtu (2026-12 기준), 1년 전 대비 -29.4%. 관측 구간(2010-01~2026-12, 204개) 안에서 하위 52% 위치.",
+  "current_comment": "최근값 2.97 $/MMBtu (2026-12 기준), 1년 전 대비 -30.3%. 관측 구간(2010-01~2026-12, 204개) 안에서 하위 47% 위치.",
   "leader_principle": "가스값이 생산 원가 아래로 내려가 시추기가 줄고, 재고가 5년 평균 아래로 내려가기 시작할 때가 바닥 길목이다. 한파·지정학 뉴스로 값이 치솟을 때는 이미 늦다.",
   "historical_bottom": {
    "min": 1.92,
@@ -1928,8 +1928,8 @@ window.CYCLE_DATA = {
     },
     {
      "name": "3대 가격 차이",
-     "value": "HH 2.70 · TTF 19.94 · JKM 20.66 ($/MMBtu) · JKM−TTF +0.73 · TTF−HH +17.24",
-     "as_of": "2026-12-29",
+     "value": "HH 2.62 · TTF 19.80 · JKM 20.45 ($/MMBtu) · JKM−TTF +0.66 · TTF−HH +17.18",
+     "as_of": "2026-12-30",
      "auto": true,
      "signal": "JKM 이 TTF 보다 비싸요 → LNG 화물이 아시아로. 미국 대비 차이 +17.2달러 → 미국 LNG 수출 수익성 큼",
      "when": "매일 · JKM, TTF, HH (HH 는 EIA 현물가, TTF·JKM 은 선물 종가)",
