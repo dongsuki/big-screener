@@ -1,6 +1,6 @@
 // 사이클 레이더 데이터 — build_cycle_data.py 가 자동 생성합니다. 직접 고치지 마세요.
-// 생성 시각: 2027-01-01 07:36
-window.CYCLE_UPDATED = "2027-01-01 07:30";
+// 생성 시각: 2027-01-02 07:37
+window.CYCLE_UPDATED = "2027-01-02 07:30";
 window.CYCLE_DATA = {
  "semiconductor": {
   "id": "semiconductor",
@@ -1928,7 +1928,7 @@ window.CYCLE_DATA = {
     },
     {
      "name": "3대 가격 차이",
-     "value": "HH 2.62 · TTF 20.58 · JKM 20.30 ($/MMBtu) · JKM−TTF -0.28 · TTF−HH +17.96",
+     "value": "HH 2.62 · TTF 20.60 · JKM 20.59 ($/MMBtu) · JKM−TTF -0.01 · TTF−HH +17.98",
      "as_of": "2026-12-31",
      "auto": true,
      "signal": "아시아·유럽 값이 비슷해요. 미국 대비 차이 +18.0달러 → 미국 LNG 수출 수익성 큼",
